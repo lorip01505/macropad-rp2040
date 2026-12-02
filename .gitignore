@@ -1,0 +1,13 @@
+# KiCad temporary & backup files
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.lck
+fp-info-cache
+*.rpt
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

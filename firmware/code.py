@@ -74,6 +74,13 @@ try:
     from adafruit_display_text import label
     from adafruit_st7789 import ST7789
 
+    # CircuitPython 9+ usa il modulo "fourwire"; le versioni 8 e precedenti
+    # avevano FourWire dentro "displayio". Proviamo prima il nuovo nome.
+    try:
+        from fourwire import FourWire
+    except ImportError:
+        from displayio import FourWire
+
     displayio.release_displays()
 
     # Accende la retroilluminazione (BLK su GP5)
@@ -82,7 +89,7 @@ try:
     blk.value = True
 
     spi = busio.SPI(clock=board.GP10, MOSI=board.GP11)
-    display_bus = displayio.FourWire(
+    display_bus = FourWire(
         spi,
         command=board.GP9,
         chip_select=board.GP7,
@@ -175,6 +182,13 @@ keyboard.modules.append(encoder_handler)
 # i2c_qwiic = busio.I2C(scl=board.GP19, sda=board.GP18)
 
 # --- 6. Scorciatoie dei 6 tasti per i 3 profili ---
+# ATTENZIONE LAYOUT TASTIERA: i codici KC.* indicano la POSIZIONE FISICA del
+# tasto su una tastiera americana (layout US). Se il PC usa il layout ITALIANO,
+# alcuni simboli cambiano:
+#   KC.SLSH -> tasto "-"    KC.GRV  -> tasto "\"
+#   KC.EQL  -> tasto "i accentata"   KC.MINS -> tasto "'" (apostrofo)
+# Lettere, numeri, F1-F12 e Ctrl/Shift/Alt restano uguali.
+# Prova ogni scorciatoia sul tuo PC e, se serve, cambia il codice KC.* qui sotto.
 FIT_VIEW = KC.LCTL(KC.F)
 UNDO     = KC.LCTL(KC.Z)
 SAVE     = KC.LCTL(KC.S)

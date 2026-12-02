@@ -12,7 +12,7 @@ import math
 import os
 import cadquery as cq
 
-CAD_DIR = r"c:\Users\lorip\Documents\LOLLO\macropad-rp2040-ai\cad"
+CAD_DIR = os.path.dirname(os.path.abspath(__file__))  # cartella di questo script (cad/)
 os.makedirs(CAD_DIR, exist_ok=True)
 
 # --- 1. Parametri principali (modificabili liberamente!) ---
@@ -28,7 +28,7 @@ FLOOR_T = 2.2                              # Spessore fondo base inferiore
 
 TILT_DEG = 9.0                             # Inclinazione ergonomica PCB + tasti
 TILT_RAD = math.radians(TILT_DEG)
-VISOR_DEG = 35.0                           # Inclinazione visiera OLED 0.91" rispetto alla scrivania
+VISOR_DEG = 35.0                           # Inclinazione visiera schermo IPS 1.14" ST7789 rispetto alla scrivania
 
 # Quota Z del centro della faccia inferiore della PCB (B.Cu) rispetto alla scrivania Z = 0
 # Al bordo frontale (v = -37): Z_bcu = 12.6 - 37*sin(9°) = 6.81 mm -> 4.61 mm liberi sotto B.Cu!
@@ -158,9 +158,9 @@ for (u, v) in (BOOT_UV, RST_UV):
 
 
 # ==============================================================================
-# 3. GUSCIO SUPERIORE + PIASTRA TASTI 1.5 mm + VISIERA OLED 35° (top_shell)
+# 3. GUSCIO SUPERIORE + PIASTRA TASTI 1.5 mm + VISIERA SCHERMO IPS 35° (top_shell)
 # ==============================================================================
-print("Costruzione Guscio Superiore con Visiera OLED 35° (top_shell)...")
+print("Costruzione Guscio Superiore con Visiera schermo IPS 35° (top_shell)...")
 
 # Corpo principale del guscio superiore (dal piano F.Cu z_local = 1.6 fino a +10.2 mm sopra F.Cu)
 TOP_DECK_H = 10.2  # Altezza bordo vaschetta high-profile sopra F.Cu (copre il corpo switch)
@@ -199,7 +199,7 @@ for (u, v) in SWITCH_POS:
     mx_hole = pcb_plane(SPLIT_Z_LOCAL + 2.0).center(u, v).rect(14.0, 14.0).extrude(6.0)
     top = top.cut(mx_hole)
 
-# Vano cavo/componenti sopra la barra superiore (EC11 + J2 OLED, da z = 5.1 fino a z = 9.8)
+# Vano cavo/componenti sopra la barra superiore (EC11 + J2 schermo IPS, da z = 5.1 fino a z = 9.8)
 upper_bay = (
     pcb_plane(SPLIT_Z_LOCAL + 3.5)
     .center(0.0, +21.5)

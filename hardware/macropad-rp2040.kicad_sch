@@ -10666,7 +10666,7 @@
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC" "C2826456"
+		(property "LCSC" "C5184526"
 			(at 314.9600 38.1000 0)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
@@ -10786,7 +10786,7 @@
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC" "C2826456"
+		(property "LCSC" "C5184526"
 			(at 314.9600 55.8800 0)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
@@ -10906,7 +10906,7 @@
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC" "C2826456"
+		(property "LCSC" "C5184526"
 			(at 314.9600 73.6600 0)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
@@ -11026,7 +11026,7 @@
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC" "C2826456"
+		(property "LCSC" "C5184526"
 			(at 314.9600 96.5200 0)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
@@ -11146,7 +11146,7 @@
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC" "C2826456"
+		(property "LCSC" "C5184526"
 			(at 314.9600 114.3000 0)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
@@ -11266,7 +11266,7 @@
 			(hide yes)
 			(effects (font (size 1.27 1.27)))
 		)
-		(property "LCSC" "C2826456"
+		(property "LCSC" "C5184526"
 			(at 314.9600 132.0800 0)
 			(hide yes)
 			(effects (font (size 1.27 1.27)))

@@ -1248,7 +1248,7 @@
 			(uuid "517c8473-fb8d-4238-9b2a-8c92696b95b8")
 		)
 		(embedded_fonts no)
-		(model "c:/Users/lorip/Documents/LOLLO/macropad-rp2040-ai/libs/macropad_custom.3dshapes/EC11_Rotary_Encoder.step"
+		(model "${KIPRJMOD}/../libs/macropad_custom.3dshapes/EC11_Rotary_Encoder.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3048,7 +3048,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C2826456"
+		(property "LCSC" "C5184526"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -3417,7 +3417,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C2826456"
+		(property "LCSC" "C5184526"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -4146,7 +4146,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C2826456"
+		(property "LCSC" "C5184526"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -4333,7 +4333,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C2826456"
+		(property "LCSC" "C5184526"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -9300,7 +9300,7 @@
 			(uuid "ded42bb5-1110-47e8-b0fc-288dd1e8ecd2")
 		)
 		(embedded_fonts no)
-		(model "c:/Users/lorip/Documents/LOLLO/macropad-rp2040-ai/libs/macropad_custom.3dshapes/USB_C_HRO_TYPE_C_31_M_12.step"
+		(model "${KIPRJMOD}/../libs/macropad_custom.3dshapes/USB_C_HRO_TYPE_C_31_M_12.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12684,7 +12684,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C2826456"
+		(property "LCSC" "C5184526"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -13834,7 +13834,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C2826456"
+		(property "LCSC" "C5184526"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)

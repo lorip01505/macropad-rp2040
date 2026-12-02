@@ -3,6 +3,10 @@
 *.kicad_pcb-bak
 *.kicad_sch-bak
 *.lck
+~*.lck
+*.kicad_prl
+_autosave-*
+#auto_saved_files#
 fp-info-cache
 *.rpt
 

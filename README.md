@@ -52,6 +52,8 @@ A **full-custom USB-C mechanical macro-pad** designed from scratch around a **ba
 3. **3D Print the Case:** Slice `cad/enclosure_base.stl`, `cad/enclosure_top.stl`, and `cad/knob_ec11.stl` (PLA/PETG, `0.2 mm` layer height).
 4. **Flash Firmware:** Plug in via USB-C (hold `BOOT` + tap `RESET` if needed), drag the **CircuitPython for Raspberry Pi Pico** `.uf2` onto `RPI-RP2`, then copy `firmware/boot.py`, `firmware/code.py`, `kmk/`, `neopixel.mpy`, `adafruit_st7789.mpy`, and `adafruit_display_text/` onto `CIRCUITPY`.
 
+> **Keyboard layout note:** the shortcuts in `firmware/code.py` are defined for the **US keyboard layout** (KMK sends physical key positions). On other layouts (e.g. Italian) symbol keys such as `/`, `` ` ``, `=` and `-` land on different characters: test each shortcut and adjust the `KC.*` codes if needed.
+
 ---
 
 ## License

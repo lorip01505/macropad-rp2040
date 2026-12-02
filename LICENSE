@@ -1,0 +1,46 @@
+DUAL LICENSE — RP2040 Full-Custom Mini Macro-Pad
+Copyright (c) 2026 Lorenzo
+
+This repository uses a dual license to separate software from physical hardware:
+
+===============================================================================
+1. FIRMWARE & SCRIPTS (firmware/, cad/build_enclosure_cadquery.py) — MIT License
+===============================================================================
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+===============================================================================
+2. HARDWARE, PCB & 3D CAD (hardware/, libs/, production/, cad/*.step, *.stl)
+   Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+   (CC BY-NC-SA 4.0)
+===============================================================================
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format
+- Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+- Attribution — You must give appropriate credit to Lorenzo, provide a link to
+  this repository, and indicate if changes were made.
+- NonCommercial — You may NOT use the hardware, Gerber files, or 3D CAD files
+  for commercial purposes or sell physical units without prior written permission.
+- ShareAlike — If you remix, transform, or build upon the hardware or 3D CAD,
+  you must distribute your contributions under the same CC BY-NC-SA 4.0 license.
+
+Full legal text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode

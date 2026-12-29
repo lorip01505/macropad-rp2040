@@ -1,0 +1,12 @@
+(footprint "ToolingHole_JLC_1.152mm"
+  (version 20241229)
+  (generator "macropad")
+  (layer "F.Cu")
+  (descr "Tooling hole for JLCPCB Economic assembly: 1.152 mm, not plated, 0.148 mm mask expansion")
+  (tags "tooling hole JLCPCB")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (property "Reference" "TH**" (at 0 -1.8 0) (layer "F.SilkS") (hide yes) (effects (font (size 1.0 1.0) (thickness 0.15))))
+  (property "Value" "ToolingHole_JLC_1.152mm" (at 0 1.8 0) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.15))))
+  (pad "" np_thru_hole circle (at 0 0) (size 1.152 1.152) (drill 1.152) (layers "*.Cu" "*.Mask") (solder_mask_margin 0.148))
+  (fp_circle (center 0 0) (end 0.95 0) (stroke (width 0.05) (type solid)) (fill none) (layer "F.CrtYd"))
+)

@@ -1,0 +1,23 @@
+* 3.3 V start-up from USB with the display and the RP2040 connected
+* SMF5.0A: breakdown 6.4-7.0 V at 10 mA, 9.2 V at 21.7 A (datasheet)
+.model SMF5V0 D(IS=1e-12 N=1.1 RS=0.02 BV=6.7 IBV=10m NBV=1.5)
+* AMS1117-3.3 behavioural model (dropout 1.1 V, current limit 1.1 A typical)
+.subckt AMS1117_33 vin vout gnd
+Bref ref gnd V = min(3.3, max(0, v(vin,gnd) - 1.1))
+Bpass vin vx I = max(0, min(1.1, 60*(v(ref,gnd) - v(vout,gnd))))
+Vs vx vout 0
+Iq vin gnd 5m
+Rl vout gnd 100k
+.ends
+
+Vusb host 0 PULSE(0 5 10u 20u 1u 1 2)
+Rsrc host v5 0.4
+C1 v5 a 10u
+Ra a 0 1
+C2 v5 0 0.7u
+XU2 v5 v33 0 AMS1117_33
+C3 v33 b 20u
+Rb b 0 1.5
+Cmlcc v33 0 9u
+Bload v33 0 I = 0.2 * min(1, v(v33)/3)
+.end

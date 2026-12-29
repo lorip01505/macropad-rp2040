@@ -1,0 +1,23 @@
+* 04_short_on_5V_strong_charger: dead short on the 5V rail 50 ms after power-up
+* Temperatures are node voltages: 1 V = 1 degC above a 25 degC room.
+* PTC JK-nSMD050-30: 0.5 A hold, 1 A trip, 0.6 W to stay tripped, trips within 0.1 s at 8 A (datasheet)
+* AMS1117: 1.1 A current limit, thermal shutdown modelled at 165 degC, 60 degC/W, 0.12 J/degC
+Vhost host 0 PULSE(0 5.1 1m 1m 1m 1e6 2e6)
+Rport host vbus 0.35
+Cvbus vbus 0 1u
+Bptc vbus v5 I = v(vbus,v5)/(0.2*(1+0.004*v(tptc))*(1+exp((v(tptc)-100)/4)))
+Bheat 0 tptc I = v(vbus,v5)*v(vbus,v5)/(0.2*(1+0.004*v(tptc))*(1+exp((v(tptc)-100)/4)))
+Cptc tptc 0 13m
+Rptc tptc 0 167
+C1 v5 0 10u
+Rbleed v5 0 10k
+Bldo v5 v33 I = 1.1*(1+tanh((min(3.3,v(v5)-1.1)-v(v33))*20))/2/(1+exp((v(tldo)-140)/3))
+Bhot 0 tldo I = v(v5,v33)*1.1*(1+tanh((min(3.3,v(v5)-1.1)-v(v33))*20))/2/(1+exp((v(tldo)-140)/3))
+Cldo tldo 0 0.12
+Rldo tldo 0 60
+C3 v33 0 20u
+Rl33 v33 0 25
+Vsc sc 0 PULSE(0 1 50m 1m 1m 1e6 2e6)
+Sshort v5 0 sc 0 dead
+.model dead SW(VT=0.5 VH=0.1 RON=0.05 ROFF=1MEG)
+.end

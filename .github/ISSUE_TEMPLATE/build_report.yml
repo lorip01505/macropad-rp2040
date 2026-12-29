@@ -1,0 +1,16 @@
+name: Build report
+description: You built one, or you are building it. Tell us how it goes
+labels: [build report]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: How did it go?
+      description: What worked, what did not, what was not clear in the guides. Photos are very welcome.
+    validations:
+      required: true
+  - type: input
+    id: order
+    attributes:
+      label: When did you order the board, and what did it cost?
+      placeholder: January 2027, 58 EUR with shipping

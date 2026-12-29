@@ -1,0 +1,40 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  firmware:
+    name: Firmware on a simulated macropad
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -r firmware/tests/requirements.txt
+      - run: python -m pytest firmware/tests
+
+  board:
+    name: Electrical and layout rules
+    runs-on: ubuntu-latest
+    container:
+      image: kicad/kicad:10.0
+      options: --user root
+    steps:
+      - uses: actions/checkout@v5
+      - name: Electrical rules
+        run: kicad-cli sch erc --severity-error --exit-code-violations --output erc.rpt hardware/macropad-rp2040.kicad_sch
+      - name: Layout rules
+        run: >
+          kicad-cli pcb drc --severity-error --schematic-parity --exit-code-violations
+          --output drc.rpt hardware/macropad-rp2040.kicad_pcb
+      - name: Reports
+        if: always()
+        run: cat erc.rpt drc.rpt

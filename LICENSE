@@ -1,10 +1,12 @@
-DUAL LICENSE — RP2040 Full-Custom Mini Macro-Pad
-Copyright (c) 2026 Lorenzo
+DUAL LICENSE - Macropad RP2040
+Copyright (c) 2026 Lorenzo Pirini
 
-This repository uses a dual license to separate software from physical hardware:
+This repository contains software and hardware, each with its own license.
 
 ===============================================================================
-1. FIRMWARE & SCRIPTS (firmware/, cad/build_enclosure_cadquery.py) — MIT License
+1. SOFTWARE - MIT License
+   firmware/ (except the third-party files listed below), production/make_files.py,
+   hardware/simulation/*.cir, .github/
 ===============================================================================
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -26,21 +28,31 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ===============================================================================
-2. HARDWARE, PCB & 3D CAD (hardware/, libs/, production/, cad/*.step, *.stl)
-   Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
-   (CC BY-NC-SA 4.0)
+2. HARDWARE, CASE AND DOCUMENTATION - CC BY-NC-SA 4.0
+   hardware/, production/ (files to order), enclosure/, docs/
 ===============================================================================
 
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+
 You are free to:
-- Share — copy and redistribute the material in any medium or format
-- Adapt — remix, transform, and build upon the material
+- Share: copy and redistribute the material in any medium or format
+- Adapt: remix, transform, and build upon the material
 
 Under the following terms:
-- Attribution — You must give appropriate credit to Lorenzo, provide a link to
+- Attribution: give appropriate credit to Lorenzo Pirini, provide a link to
   this repository, and indicate if changes were made.
-- NonCommercial — You may NOT use the hardware, Gerber files, or 3D CAD files
-  for commercial purposes or sell physical units without prior written permission.
-- ShareAlike — If you remix, transform, or build upon the hardware or 3D CAD,
-  you must distribute your contributions under the same CC BY-NC-SA 4.0 license.
+- NonCommercial: you may not use the material for commercial purposes, or sell
+  physical units, without prior written permission.
+- ShareAlike: if you remix, transform, or build upon the material, you must
+  distribute your contributions under the same license.
 
 Full legal text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+===============================================================================
+3. THIRD-PARTY FILES
+===============================================================================
+
+- firmware/CIRCUITPY/lib/: CircuitPython libraries by Adafruit Industries, MIT
+  License. Sources and versions are listed in the README of that folder.
+- firmware/CIRCUITPY/fonts/: made from Barlow Semi Condensed, Copyright 2017
+  The Barlow Project Authors, SIL Open Font License 1.1, see OFL.txt there.

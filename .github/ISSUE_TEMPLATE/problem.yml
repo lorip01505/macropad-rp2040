@@ -1,0 +1,27 @@
+name: Problem
+description: Something does not work or is wrong
+labels: [bug]
+body:
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options:
+        - Board
+        - Case
+        - Firmware
+        - Guides
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: What you did, what you expected and what you saw. For the board, add the voltages of the test pads if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Photos, messages on the display, the text of the serial console, your config.py

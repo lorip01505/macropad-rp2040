@@ -1,64 +1,97 @@
-# RP2040 Full-Custom Mini Macro-Pad
+<div align="center">
 
-![RP2040 Mini Macro-Pad Showcase](docs/images/macropad_showcase.gif)
+# Macropad RP2040
 
-A **full-custom USB-C mechanical macro-pad** designed from scratch around a **bare RP2040 (`QFN-56`) microcontroller** in **KiCad 10.0**, optimized for **JLCPCB Single-Side Economic PCBA**, housed in a parametric **dual-slope (`9°` + `35°`) 3D-printed enclosure** built in **CadQuery**, and running **CircuitPython + KMK** with a full-color **1.14" IPS (`ST7789`)** display.
+**Six keys, a knob, a colour display and light under the base. Designed from the bare chip up.**
 
----
+![Macropad RP2040](docs/images/macropad.gif)
 
-## Key Features
+[![Checks](https://github.com/lorip01505/macropad-rp2040/actions/workflows/checks.yml/badge.svg)](https://github.com/lorip01505/macropad-rp2040/actions/workflows/checks.yml)
+![KiCad 10](https://img.shields.io/badge/KiCad-10-314CB0)
+![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-2024-DA291C)
+![CircuitPython 11](https://img.shields.io/badge/CircuitPython-11-652F8E)
+![License](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY--NC--SA-9FE870)
 
-- **Bare `RP2040` Core:** `QFN-56` MCU + `16 MB` QSPI Flash (`W25Q128JVSIQ`) + `12 MHz` crystal + `AMS1117-3.3` LDO + `USB-C` (`5.1 kΩ` CC resistors + `USBLC6-2SC6` ESD protection) + `BOOT` / `RESET` buttons.
-- **6 Hot-Swap Mechanical Keys:** Kailh MX hot-swap sockets (`19.05 mm` pitch) in a `2×3` anti-ghosting diode matrix (`1N4148W`).
-- **Rotary Encoder + Click:** `EC11` encoder with a custom 3D-printed low-profile knurled `Ø 19 mm` knob.
-- **1.14" Color IPS Display (`240 × 135`, `ST7789`):** Driven over hardware `SPI1` (`GP5, GP7–GP11`) with a live 2×3 shortcut grid and profile banner, mounted in a **`35°` angled visor**.
-- **Status RGB + Expansion:** Reverse-mount `SK6812MINI-E` RGB LED (`GP6`) shining through a milled PCB light window + `Qwiic / STEMMA QT` I2C1 expansion port (`GP18/GP19`).
-- **Manufacturing Verified:** **`ERC = 0 Errors`** · **`DRC = 0 Errors, 0 Unconnected, 0 Parity`** · 100% SMD on `B.Cu` (51 parts) for single-side JLCPCB PCBA.
+[Leggi in italiano](README.it.md) · [Video](docs/images/macropad.mp4) · [Order the board](docs/ordering.md) · [Build it](docs/building.md) · [Firmware](docs/firmware.md)
 
----
+</div>
 
-## Repository Structure
+> **Status: ready to order, not built yet.** The board passes every electrical and layout rule, the power supply is simulated, the case
+> is checked against the 3D model of the board and the firmware runs on a simulated macropad. Nobody has soldered one so far:
+> if you are the first, please [tell us how it went](../../issues/new/choose).
 
-| Folder | Contents |
+## What it does
+
+- **Six mechanical keys** with hot-swap sockets: change the switches without soldering.
+- **A knob** for zoom, volume or scrolling. Press it to change profile, hold it to set the light.
+- **A 1.47 inch colour display** that shows what each key does right now.
+- **Light under the base** that takes the colour of the profile and answers to keys and knob.
+- **One text file** to change everything. No program to install, no driver.
+- **A Qwiic port** on the side for sensors and other modules.
+
+Profiles for SOLIDWORKS, Siemens NX, media and VS Code are ready to use.
+
+![What the display shows](docs/images/display.png)
+
+## Inside
+
+![Exploded view](docs/images/exploded.jpg)
+
+| | |
 |---|---|
-| `hardware/` | KiCad 10.0 source project (`.kicad_pro`, `.kicad_sch`, `.kicad_pcb`, `fp-lib-table`) |
-| `libs/` | Custom Kailh MX hot-swap footprint (`CPG151101S11`) & custom `.step` 3D models |
-| `production/` | Ready-to-order JLCPCB files: `gerbers_macropad_rp2040.zip`, `bom_jlcpcb.csv`, `cpl_jlcpcb.csv` |
-| `cad/` | Ready-to-print `.stl` files, FeatureWorks-ready `.step` parts, `macropad_complete_assembly.step`, and parametric `build_enclosure_cadquery.py` |
-| `firmware/` | Ready-to-copy CircuitPython + KMK firmware (`boot.py`, `code.py`) with 3 switchable profiles |
+| Size | 67 × 75 mm, from 18 to 27 mm high, tilted by 7° |
+| Processor | RP2040, two cores at 125 MHz, 16 MB of memory |
+| Board | 62 × 70.5 mm, 2 layers, all machine-mounted parts on one side |
+| Display | Waveshare 1.47", 320 × 172 pixels, IPS |
+| Keys | 6 MX style, 19.05 mm pitch, hot-swap |
+| Light | 6 RGB LEDs behind a translucent base |
+| Connection | USB-C |
+| Case | 5 printed parts, no supports, 4 screws |
 
----
-
-## Hardware & CAD Gallery
-
-| Assembled 3D Studio Render (`1.14"` Color IPS) | 3D Exploded Assembly (Real PCB + 2-Piece Case) |
+| Component side | Top side |
 |---|---|
-| ![Assembled](docs/images/01_hero_assembled.png) | ![Exploded](docs/images/05_exploded_3d.png) |
+| ![Component side](docs/images/pcb-bottom.png) | ![Top side](docs/images/pcb-top.png) |
 
-| Top 3D PCB (User Side — 8-Pin IPS Header) | Bottom 3D PCB (JLCPCB Single-Side PCBA) |
+## Make one
+
+1. **[Order the board](docs/ordering.md)** from JLCPCB: about 45 USD plus shipping for five boards, two of them assembled.
+2. **[Print the case](enclosure/README.md)**: five parts, 40 g of plastic, less than two hours on a fast printer.
+3. **[Build it](docs/building.md)**: 15 easy solder joints and four screws, with the checks to do before the first power-up.
+4. **[Load the firmware](docs/firmware.md)** and make the keys yours.
+
+Beyond the board you need switches, keycaps, an encoder, the display and a few screws: about 30 EUR, listed in the building guide.
+
+## Is it safe to plug in?
+
+That was the first question for this version. A resettable fuse, a surge clamp and static protection sit between the computer and the
+board, and the worst cases were simulated:
+
+| What happens | Result |
 |---|---|
-| ![PCB Top](docs/images/03_pcb_top_3d.png) | ![PCB Bottom](docs/images/04_pcb_bottom_3d.png) |
+| The cable is plugged into a live port | 5.2 V at most with a normal cable, and the parts accept 5.5 V |
+| A short circuit on the 5 V line | the fuse opens and leaves 0.15 A |
+| A short circuit on the 3.3 V line | the regulator limits the current and heats up: unplug the cable |
 
-| KiCad 10 Schematic (`0 ERC Errors`) |
-|---|
-| ![Schematic](docs/images/02_schematic.png) |
+[Circuits, graphs and limits of the simulations](hardware/simulation/README.md)
 
----
+## What is in each folder
 
-## Quick Build Guide
+| Folder | Content |
+|---|---|
+| [`hardware`](hardware) | KiCad project, footprints, 3D models, simulations |
+| [`production`](production) | files to upload to JLCPCB, and the script that makes them |
+| [`enclosure`](enclosure) | SOLIDWORKS parts, STEP and files to print |
+| [`firmware`](firmware) | what to copy to the macropad, examples, tests |
+| [`docs`](docs) | guides, and [how it is made](docs/design.md) |
 
-1. **Order the PCB on JLCPCB:** Upload `production/gerbers_macropad_rp2040.zip`, enable **Economic PCBA → Bottom Side**, upload `bom_jlcpcb.csv` & `cpl_jlcpcb.csv`, and verify orientations in the JLCPCB 3D viewer.
-2. **Additional Parts:** `1×` `1.14"` `240×135` `ST7789` SPI 8-pin IPS display, `1×` `EC11` rotary encoder, `6×` Cherry MX/Gateron switches + `1u` keycaps, `4×` `M3 × 10–12 mm` screws (+ optional M3 brass inserts).
-3. **3D Print the Case:** Slice `cad/enclosure_base.stl`, `cad/enclosure_top.stl`, and `cad/knob_ec11.stl` (PLA/PETG, `0.2 mm` layer height).
-4. **Flash Firmware:** Plug in via USB-C (hold `BOOT` + tap `RESET` if needed), drag the **CircuitPython for Raspberry Pi Pico** `.uf2` onto `RPI-RP2`, then copy `firmware/boot.py`, `firmware/code.py`, `kmk/`, `neopixel.mpy`, `adafruit_st7789.mpy`, and `adafruit_display_text/` onto `CIRCUITPY`.
+Version 1.1 is still in the history, under the tag `v1.1`: [here is what changed](CHANGELOG.md).
 
-> **Keyboard layout note:** the shortcuts in `firmware/code.py` are defined for the **US keyboard layout** (KMK sends physical key positions). On other layouts (e.g. Italian) symbol keys such as `/`, `` ` ``, `=` and `-` land on different characters: test each shortcut and adjust the `KC.*` codes if needed.
+## Contributing
 
----
+Build reports, photos, configurations for other programs and corrections to the guides are all welcome: see
+[CONTRIBUTING](CONTRIBUTING.md) and the [people behind it](CONTRIBUTORS.md).
 
 ## License
 
-- **Firmware & Python Scripts** (`firmware/`, `cad/build_enclosure_cadquery.py`): **MIT License**
-- **Hardware, PCB & 3D CAD** (`hardware/`, `libs/`, `production/`, `cad/*.step`, `cad/*.stl`): **CC BY-NC-SA 4.0** (free for personal & educational builds with credit; no commercial selling without permission).
-
-See [LICENSE](LICENSE) for full details.
+Firmware and scripts: [MIT](LICENSE). Board, case and documentation: [CC BY-NC-SA 4.0](LICENSE). You can build it, change it and
+share it; you cannot sell it without asking.

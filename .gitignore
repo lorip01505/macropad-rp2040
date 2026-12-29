@@ -1,17 +1,31 @@
-# KiCad temporary & backup files
+# KiCad
 *-backups/
 *.kicad_pcb-bak
 *.kicad_sch-bak
-*.lck
-~*.lck
 *.kicad_prl
+*.lck
+~*
 _autosave-*
-#auto_saved_files#
 fp-info-cache
 *.rpt
 
-# Python / OS
+# SOLIDWORKS
+~$*
+*.bak
+
+# Python
 __pycache__/
 *.pyc
+.pytest_cache/
+.venv/
+
+# System
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Working notes and old versions, kept only on the author's computer
+/_archivio/
+/AGENTS.md
+/docs/stato.md
+/docs/log.md

@@ -1,0 +1,19 @@
+* text=auto eol=lf
+
+*.kicad_sch text eol=lf linguist-generated
+*.kicad_pcb text eol=lf linguist-generated
+*.kicad_mod text eol=lf linguist-generated
+*.kicad_sym text eol=lf linguist-generated
+*.step text eol=lf linguist-generated
+
+*.png binary
+*.jpg binary
+*.gif binary
+*.mp4 binary
+*.zip binary
+*.pcf binary
+*.mpy binary
+*.stl binary
+*.3mf binary
+*.SLDPRT binary
+*.SLDASM binary

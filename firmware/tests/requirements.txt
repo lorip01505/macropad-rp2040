@@ -1,0 +1,6 @@
+# Libraries used by the tests on a computer. The macropad has its own copies in CIRCUITPY/lib.
+adafruit-circuitpython-hid==6.1.10
+adafruit-circuitpython-display-text==5.0.7
+adafruit-circuitpython-bitmap-font==2.5.1
+pillow
+pytest

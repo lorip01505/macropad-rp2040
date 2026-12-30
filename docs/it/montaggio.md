@@ -1,5 +1,9 @@
 # Montaggio e prima accensione
 
+> [!WARNING]
+> Il saldatore scotta e una saldatura sbagliata può rovinare la scheda o il computer. Lo fai **a tuo rischio**.
+> Nessuna garanzia, nessuna responsabilità: [avviso](../../README.it.md#avviso).
+
 Tempo: circa un'ora e mezza. Difficoltà: facile, con 15 saldature su fori grandi.
 
 ## Cosa serve

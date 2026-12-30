@@ -1,8 +1,13 @@
 # Ordinare la scheda su JLCPCB
 
+> [!WARNING]
+> Ordini **a tuo rischio**. Prima di pagare controlla tu i file, i componenti e il prezzo.
+> Nessuna garanzia, nessuna responsabilità: [avviso](../../README.it.md#avviso).
+
 Servono circa 15 minuti. Il risultato: **5 schede, 2 delle quali già montate** (è il minimo che JLCPCB accetta).
 
-**Costo indicativo: 45 $ più spedizione e IVA**, con i prezzi del 29 dicembre 2026. Il prezzo vero è quello che vedi nel carrello.
+**Costo indicativo: 53 $ più spedizione e tasse**, con i prezzi del 30 dicembre 2026: [ecco cosa paghi](#5-pagare).
+Il prezzo vero è quello che vedi nel carrello.
 
 ## I tre file da caricare
 
@@ -71,7 +76,24 @@ Ho confrontato ogni componente con il suo disegno ufficiale JLCEDA/EasyEDA, quin
 
 ## 5. Pagare
 
-Spedizione: la più economica va bene. L'IVA italiana si paga già su JLCPCB. Tempi tipici: circa una settimana di produzione più la spedizione.
+| Cosa | $ |
+|---|---:|
+| 5 schede nude | 4 |
+| Preparazione della macchina e maschera per lo stagno | 10 |
+| 7 tipi di componenti *Extended*, circa 3 l'uno | 21 |
+| Tutti i componenti per due schede | 17 |
+| Saldatura e controllo del montaggio | 1 |
+| **Totale** | **53** |
+
+I componenti *Extended* non sono già sulla macchina: qualcuno deve caricare a mano ogni tipo. Qui sono l'RP2040, il quarzo, la presa USB, i LED
+colorati, le prese dei tasti, il fusibile e la presa Qwiic. JLCPCB può aggiungere circa 4 $ se le linguette della presa USB vengono saldate a mano.
+
+- **La maggior parte del costo è fissa.** Farsi montare tutte e cinque le schede invece di due aggiunge solo 16 $ circa.
+- **Per spendere meno** togli la spunta a **J3** nell'elenco dei componenti: circa 4 $ in meno, e rinunci solo alla porta Qwiic.
+- **Per non spendere di più** resta su *Economic*, verde e due strati. Il solo montaggio *Standard* aggiunge circa 40 $.
+
+La spedizione più economica va bene. Si aggiungono l'IVA e, dal 2026, un dazio di 3 € e una tassa di 2 € per ogni tipo di merce nel pacco: li
+paghi nel carrello o al corriere. In Italia, tutto compreso, conta circa 75-80 €. Tempi tipici: circa una settimana di produzione più la spedizione.
 
 ## Se manca un componente
 

@@ -1,8 +1,13 @@
 # Ordering the board from JLCPCB
 
+> [!WARNING]
+> You order **at your own risk**. Check the files, the parts and the price yourself before you pay.
+> No warranty, no liability: [disclaimer](../README.md#disclaimer).
+
 It takes about 15 minutes. You get **5 boards, 2 of them assembled**, which is the smallest order JLCPCB accepts.
 
-**Expect about 45 USD plus shipping and taxes**, with the prices of 29 December 2026. The cart shows the real figure.
+**Expect about 53 USD plus shipping and taxes**, with the prices of 30 December 2026: [what you pay for](#5-paying).
+The cart shows the real figure.
 
 ## The three files
 
@@ -66,6 +71,28 @@ These parts have a direction, and the board has a white mark for each one:
 The angles in the placement file come from comparing every part, pad by pad, with the
 JLCEDA/EasyEDA Official Library ([lceda.cn](https://lceda.cn/), [easyeda.com](https://easyeda.com)), so they are expected to be right.
 JLCPCB does the mounting, though: **if a part is turned, turn it back** with the arrows on the page or write it in the notes.
+
+## 5. Paying
+
+| What | USD |
+|---|---:|
+| 5 bare boards | 4 |
+| Machine set-up and stencil | 10 |
+| 7 kinds of *Extended* parts, about 3 each | 21 |
+| All the parts for two boards | 17 |
+| Soldering and placement check | 1 |
+| **Total** | **53** |
+
+*Extended* parts are not already on the machine: somebody has to load each kind by hand. Here they are the RP2040, the crystal, the USB
+socket, the RGB lights, the key sockets, the fuse and the Qwiic socket. JLCPCB may add about 4 USD if the tabs of the USB socket are
+soldered by hand.
+
+- **Most of the cost is fixed.** Having all five boards assembled instead of two adds only about 16 USD.
+- **To spend less**, clear the tick of **J3** in the parts list: about 4 USD less, and you lose only the Qwiic port.
+- **Not to spend more**, keep *Economic*, green and two layers. *Standard* assembly alone adds about 40 USD.
+
+The cheapest shipping is fine. Orders to the European Union also pay VAT and, since 2026, a duty of 3 EUR and a fee of 2 EUR for each
+kind of goods in the parcel, in the cart or to the courier.
 
 ## If a part is missing
 

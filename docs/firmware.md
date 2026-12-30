@@ -1,5 +1,8 @@
 # Firmware
 
+> [!WARNING]
+> You use this **at your own risk**. No warranty, no liability: [disclaimer](../README.md#disclaimer).
+
 The macropad is a normal USB keyboard for the computer, so it needs no driver. You change its keys by editing a text file.
 
 ## First installation

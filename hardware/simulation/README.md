@@ -1,5 +1,9 @@
 # Power supply simulations
 
+> [!WARNING]
+> These are calculations on models, **not a guarantee of safety**.
+> No warranty, no liability: [disclaimer](../../README.md#disclaimer).
+
 SPICE (ngspice, the engine inside KiCad) answers one question: can this board damage itself, or what it is plugged into?
 
 ![Simulation results](simulation-results.png)

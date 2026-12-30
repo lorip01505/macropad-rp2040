@@ -1,5 +1,8 @@
 # Il programma
 
+> [!WARNING]
+> Lo usi **a tuo rischio**. Nessuna garanzia, nessuna responsabilità: [avviso](../../README.it.md#avviso).
+
 Il macropad si presenta al computer come una tastiera, quindi non servono driver. I tasti si cambiano scrivendo in un file di testo.
 
 ## Installarlo la prima volta

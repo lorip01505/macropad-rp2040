@@ -1,5 +1,8 @@
 # How it is made
 
+> [!WARNING]
+> You use this **at your own risk**. No warranty, no liability: [disclaimer](../README.md#disclaimer).
+
 Notes for those who want to understand the board, change it or learn from it.
 
 ```mermaid

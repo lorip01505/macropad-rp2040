@@ -1,5 +1,9 @@
 # Building it and switching it on
 
+> [!WARNING]
+> The soldering iron burns, and a wrong joint can damage the board or your computer. You do this **at your own risk**.
+> No warranty, no liability: [disclaimer](../README.md#disclaimer).
+
 About an hour and a half. Easy: 15 solder joints, all on large holes.
 
 ## What you need

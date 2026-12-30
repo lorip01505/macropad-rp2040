@@ -56,3 +56,30 @@ Full legal text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
   License. Sources and versions are listed in the README of that folder.
 - firmware/CIRCUITPY/fonts/: made from Barlow Semi Condensed, Copyright 2017
   The Barlow Project Authors, SIL Open Font License 1.1, see OFL.txt there.
+
+===============================================================================
+4. DISCLAIMER - NO WARRANTY, NO LIABILITY
+===============================================================================
+
+This section applies to everything in this repository and in its releases:
+software, circuit board, files to order, case, guides, simulations, pictures
+and prices.
+
+This is a hobby project. Everything is provided "as is" and "as available",
+without warranty of any kind, express or implied, including fitness for a
+particular purpose, safety, accuracy and compliance with any standard.
+
+To the maximum extent permitted by applicable law, Lorenzo Pirini and the
+contributors are not liable for any damage, injury, loss, cost or claim, direct
+or indirect, that comes from these files or from anything made with them, even
+if they had been told that it could happen. This includes damage to computers
+and other equipment, burns and other injuries, fire, loss of data, wrong or
+failed orders, and defective boards or prints.
+
+The macropad is not a certified product. It has not been tested for CE, FCC or
+any other safety or electromagnetic standard. The checks and the simulations
+described here are not a guarantee. Whoever orders, builds, modifies, gives
+away or uses one is responsible for checking that it is safe and that it
+complies with the rules of their country.
+
+If you do not accept these terms, do not use these files.

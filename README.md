@@ -20,6 +20,9 @@
 > is checked against the 3D model of the board and the firmware runs on a simulated macropad. Nobody has soldered one so far:
 > if you are the first, please [tell us how it went](../../issues/new/choose).
 
+> [!WARNING]
+> **You build it and use it at your own risk.** No warranty, no liability: read the [disclaimer](#disclaimer) first.
+
 ## What it does
 
 - **Six mechanical keys** with hot-swap sockets: change the switches without soldering.
@@ -54,7 +57,7 @@ Profiles for SOLIDWORKS, Siemens NX, media and VS Code are ready to use.
 
 ## Make one
 
-1. **[Order the board](docs/ordering.md)** from JLCPCB: about 45 USD plus shipping for five boards, two of them assembled.
+1. **[Order the board](docs/ordering.md)** from JLCPCB: about 53 USD plus shipping and taxes for five boards, two of them assembled.
 2. **[Print the case](enclosure/README.md)**: five parts, 40 g of plastic, less than two hours on a fast printer.
 3. **[Build it](docs/building.md)**: 15 easy solder joints and four screws, with the checks to do before the first power-up.
 4. **[Load the firmware](docs/firmware.md)** and make the keys yours.
@@ -72,7 +75,7 @@ board, and the worst cases were simulated:
 | A short circuit on the 5 V line | the fuse opens and leaves 0.15 A |
 | A short circuit on the 3.3 V line | the regulator limits the current and heats up: unplug the cable |
 
-[Circuits, graphs and limits of the simulations](hardware/simulation/README.md)
+Simulations are not measurements and **not a guarantee**: [circuits, graphs and limits](hardware/simulation/README.md).
 
 ## What is in each folder
 
@@ -90,6 +93,17 @@ Version 1.1 is still in the history, under the tag `v1.1`: [here is what changed
 
 Build reports, photos, configurations for other programs and corrections to the guides are all welcome: see
 [CONTRIBUTING](CONTRIBUTING.md) and the [people behind it](CONTRIBUTORS.md).
+
+## Disclaimer
+
+This is a hobby project, shared for free, **as it is and without any warranty**. Nobody has built version 2 yet.
+
+Ordering, building and using it is your choice and **your responsibility**. As far as the law allows, Lorenzo Pirini and the
+contributors are **not liable** for any damage, injury, loss or cost that comes from the files, the guides or a macropad made from
+them: a damaged computer, a burn, a wrong order, a faulty board or anything else.
+
+It is not a certified product: it has no CE or FCC marking. Checks and simulations do not guarantee that it is safe. If you are not
+sure what you are doing, ask someone who is. The full text is in the [LICENSE](LICENSE).
 
 ## License
 

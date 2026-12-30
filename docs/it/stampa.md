@@ -1,5 +1,8 @@
 # Stampare il case
 
+> [!WARNING]
+> Lo usi **a tuo rischio**. Nessuna garanzia, nessuna responsabilità: [avviso](../../README.it.md#avviso).
+
 Cinque pezzi, **senza supporti**, circa 40 g di plastica. Quattro viti da sotto tengono insieme tutto.
 
 ![I cinque pezzi e quello che contengono](../images/exploded-it.jpg)

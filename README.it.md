@@ -14,6 +14,9 @@
 > simulata, il case è verificato sul modello 3D della scheda e il programma gira su un macropad simulato. Nessuno però ne ha ancora
 > saldato uno: se sei il primo, [racconta com'è andata](../../issues/new/choose).
 
+> [!WARNING]
+> **Lo costruisci e lo usi a tuo rischio.** Nessuna garanzia e nessuna responsabilità: leggi prima l'[avviso](#avviso).
+
 ## Cosa fa
 
 - **Sei tasti meccanici** con prese hot-swap: gli switch si cambiano senza saldare.
@@ -48,7 +51,7 @@ Sono già pronti i profili per SOLIDWORKS, Siemens NX, multimedia e VS Code.
 
 ## Costruirne uno
 
-1. **[Ordina la scheda](docs/it/ordine.md)** su JLCPCB: circa 45 $ più spedizione per cinque schede, due già montate.
+1. **[Ordina la scheda](docs/it/ordine.md)** su JLCPCB: circa 53 $ più spedizione e tasse per cinque schede, due già montate.
 2. **[Stampa il case](docs/it/stampa.md)**: cinque pezzi, 40 g di plastica, meno di due ore con una stampante veloce.
 3. **[Montalo](docs/it/montaggio.md)**: 15 saldature facili e quattro viti, con i controlli da fare prima di accendere.
 4. **[Carica il programma](docs/it/firmware.md)** e scegli i tuoi tasti.
@@ -66,7 +69,7 @@ di picchi e la protezione dalle scariche elettrostatiche. I casi peggiori sono s
 | Cortocircuito sui 5 V | il fusibile si apre e lascia passare 0,15 A |
 | Cortocircuito sui 3,3 V | il regolatore limita la corrente e si scalda: stacca il cavo |
 
-[Circuiti, grafici e limiti delle simulazioni](hardware/simulation/README.md)
+Le simulazioni non sono misure e **non sono una garanzia**: [circuiti, grafici e limiti](hardware/simulation/README.md).
 
 ## Cosa c'è nelle cartelle
 
@@ -79,6 +82,17 @@ di picchi e la protezione dalle scariche elettrostatiche. I casi peggiori sono s
 | [`docs`](docs) | guide, e [come è fatto](docs/design.md) |
 
 La versione 1.1 resta nella storia, con l'etichetta `v1.1`: [ecco cosa è cambiato](CHANGELOG.md).
+
+## Avviso
+
+Questo è un progetto amatoriale, condiviso gratis, **così com'è e senza alcuna garanzia**. Nessuno ha ancora costruito la versione 2.
+
+Ordinarlo, costruirlo e usarlo è una tua scelta e **una tua responsabilità**. Nei limiti consentiti dalla legge, Lorenzo Pirini e chi
+ha contribuito **non rispondono** di danni, infortuni, perdite o spese che derivano dai file, dalle guide o da un macropad costruito
+con essi: un computer danneggiato, una scottatura, un ordine sbagliato, una scheda difettosa o qualsiasi altra cosa.
+
+Non è un prodotto certificato: non ha la marcatura CE. Controlli e simulazioni non garantiscono che sia sicuro. Se non sei sicuro di
+quello che fai, chiedi a qualcuno che lo sa. Il testo completo è nella [LICENSE](LICENSE).
 
 ## Licenza
 

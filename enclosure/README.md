@@ -1,5 +1,8 @@
 # Case
 
+> [!WARNING]
+> You use this **at your own risk**. No warranty, no liability: [disclaimer](../README.md#disclaimer).
+
 Five printed parts, **no supports**, about 40 g of plastic. Four screws from below hold everything together.
 
 [Leggi in italiano](../docs/it/stampa.md)
